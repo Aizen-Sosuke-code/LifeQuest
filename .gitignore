@@ -1,0 +1,9 @@
+.git_old/
+.idea/
+local.properties
+*.iml
+.gradle/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
